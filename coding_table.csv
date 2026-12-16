@@ -139,7 +139,6 @@ L064,§7 Detection and auditing,Black-box auditing,Auditing Hidden Objectives,Au
 S00081,§7 Detection and auditing,Black-box auditing,Backdoor Self-Awareness,From Poisoned to Aware: Fostering Backdoor Self-Awareness in LLMs,ICML 2026 spotlight,2026,shen2026poisoned
 S02170,§7 Detection and auditing,Black-box auditing,Tell Me About Yourself,Tell me about yourself: LLMs are aware of their learned behaviors,ICLR 2025 Spotlight,2025,betley2025tell
 S02727,§7 Detection and auditing,Black-box auditing,RAVEN Propaganda AI,Propaganda AI: An Analysis of Semantic Divergence in Large Language Models,ICLR 2026 Poster,2026,min2026propaganda
-S03167,§7 Detection and auditing,Black-box auditing,Detecting Native Ads,Detecting Generated Native Ads in Conversational Search,International World Wide Web Conference (WWW),2024,schmidt2024detecting
 S03258,§7 Detection and auditing,Black-box auditing,Has this Fact been Edited,Has this Fact been Edited? Detecting Knowledge Edits in Language Models,Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT),2025,youssef2025edited
 S03262,§7 Detection and auditing,Black-box auditing,KETI Edit Type ID,Identifying Knowledge Editing Types in Large Language Models,ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD),2025,li2025identifying
 S03511,§7 Detection and auditing,Black-box auditing,SRFT Self-Report,Spilling the Beans: Teaching LLMs to Self-Report Their Hidden Objectives,ICLR 2026 Poster,2026,li2026spilling
